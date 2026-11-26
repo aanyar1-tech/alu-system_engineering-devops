@@ -1,4 +1,4 @@
-# Configure SSH client to use ~/.ssh/school and refuse password authentication
+# Configure SSH client to use ~/.ssh/school and disable password authentication
 
 file_line { 'Turn off passwd auth':
 ensure => present,
